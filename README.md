@@ -7,17 +7,12 @@ A sequential C/GSL verification and benchmark package for the **Binary Interacti
 ---
 
 ## Authors and Affiliation
-
-* **Author**: Shun-ichi Oikawa (及川 俊一) — Faculty of Engineering, Hokkaido University, Sapporo 060-8628, Japan
-* **Contact**: `lopia312oikawa@gmail.com` | ORCID: [0009-0001-5603-2787](https://orcid.org)
-
----
+* **Author**: Shun-ichi Oikawa (及川 俊一) — Invited Teacher, Faculty of Engineering, Hokkaido University, Sapporo 060-8628, Japan
+* **Contact**: oikawa@qe.eng.hokudai.ac.jp | **ORCID**: [0009-0001-5603-2787](https://orcid.org)
 
 ## Citation
-
-* **Paper**: Shun-ichi Oikawa, *Communications in Nonlinear Science and Numerical Simulation*, Vol. 32, pp. 273–284 (2016). DOI: [10.1016/j.cnsns.2015.11.011](https://doi.org)
-* **Zenodo Archives**: Sequential C/GSL (`10.5281/zenodo.24122562`), 3D Multi-Body Hybrid Fortran/CUDA (`10.5281/zenodo.24131822`)
-
+* **Paper**: Shun-ichi Oikawa, *Communications in Nonlinear Science and Numerical Simulation*, Vol. 32, pp. 273–284 (2016). DOI: [10.1016/j.cnsns.2015.08.021](https://doi.org/10.1016/j.cnsns.2015.08.021)
+* **Zenodo Archives**: Sequential C/GSL ([10.5281/zenodo.24122562](https://doi.org)), 3D Multi-Body Hybrid Fortran/CUDA ([10.5281/zenodo.24131822](https://doi.org))
 ---
 
 ## Background, Requirements & Setup

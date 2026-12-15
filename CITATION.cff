@@ -1,13 +1,25 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "BIA (Binary Interaction Approximation) Public C/GSL Code Package (bia_public)"
-version: "v1.0.1"
-date-released: 2026-11-28
-doi: "10.5281/zenodo.24122562"
-license: "GPL-3.0"
-repository-code: "https://github.com"
 authors:
   - family-names: "Oikawa"
     given-names: "Shun-ichi"
-    affiliation: "Faculty of Engineering, Hokkaido University"
     orcid: "https://orcid.org"
+    affiliation: "Faculty of Engineering, Hokkaido University"
+    email: "oikawa@qe.eng.hokudai.ac.jp"
+title: "bia_public: Binary Interaction Approximation (BIA) Code Package (Sequential C/GSL)"
+version: "v1.0.1"
+doi: "10.5281/zenodo.24122562"
+date-released: 2026-12-15
+license: "GPL-3.0"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Oikawa"
+      given-names: "Shun-ichi"
+  title: "A force evaluation free method to N-body problems: Binary interaction approximation"
+  journal: "Communications in Nonlinear Science and Numerical Simulation"
+  volume: 32
+  start: 273
+  end: 284
+  year: 2016
+  doi: "10.1016/j.cnsns.2015.08.021"
